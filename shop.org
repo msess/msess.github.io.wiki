@@ -71,3 +71,10 @@ Remember you have all these versions on your computer. So =git checkout= them an
 Git blame can also be very helpful. Run it on files and you can see why a line is the way it is.
 
 If you have any furthe questions. Email me at anjan@momi.ca.
+
+* End of Term
+
+When you are done your position as VP Services. Make sure you:
+
+- Delete all your personal information from stripe and snipcart
+- Help the new vp services add their personal information to stripe and snipcart
