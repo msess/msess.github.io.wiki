@@ -23,47 +23,50 @@ layout: productdetails
 ---
 #+END_SRC
 
-Save this file as: msess.github.io/_products/<YOUR-NAME>.md
+Save this file in: msess.github.io/_products/<YOUR-NAME>.md
 
-Here are the variables you may have trouble understanding:
+** Here are the variables you may have trouble understanding:
 
-produrl: set this to https://msess.ca/products/<YOUR-NAME>.html
+*produrl*: 
+set this to https://msess.ca/products/<YOUR-NAME>.html
 
-image: this is the image displayed on msess.ca/store
+*image*: 
+this is the image displayed on msess.ca/store
 
-image_large: this is the image of the product displayed when the user clicks for more info
+*image_large*: 
+this is the image of the product displayed when the user clicks for more info
 
 
-Lines:
+*The following lines are optional*:
 #+BEGIN_SRC markdown
 custom1-name: "Size"
 custom1-options: "Small|Medium|Large|XL"
 custom1-value: "Medium"
 #+END_SRC
-Are optional. If you dont have a custom variable you want the user to select, delete these lines. Ie. you dont need a size if you have a one size water bottle.
+If you dont have a custom variable you want the user to select, delete these lines. Ie. you dont need a size if you have a one size water bottle.
 custom1-value is the default option selected.
 
-layout: productdetails - DO NOT CHANGE THIS
+*layout: productdetails*
+DO NOT CHANGE THIS
 
-After the last ---, you may insert a blurb about the product and some images too. This blurb and images will be displayed when the user clicks for more info about the product.
+After the last =---=, you may insert a blurb about the product and some images too. The blurb and images will be displayed when the user clicks for more info about the product.
 
 Add all your image files and new product file and push your changes. In a few moments, the website's shop will display your new product.
 * Debugging
 
 This was helpful for snipcart:
-https://docs.snipcart.com/configuration/debugging
-
+[[https://docs.snipcart.com/configuration/debugging][snipcart's debugging docs]]
 
 * Git is good
 
 I always prepend all my commits pertaining to the shop with shop:
 
 You can see all my shop commits here:
-https://github.com/msess/msess.github.io/search?q=shop&type=Commits
+[[https://github.com/msess/msess.github.io/search?q=shop&type=Commits][commit's pertaining to shop]]
 
 I may have had the same problem you had so go through that and see how I fixed it or added a new thing.
 
-Remember you have all these versions on your computer. So git checkout them and run jekyll serve to see how they were before and after a commit.
+Remember you have all these versions on your computer. So =git checkout= them and run =jekyll serve= to see how they were before and after a commit.
 
 Git blame can also be very helpful. Run it on files and you can see why a line is the way it is.
 
