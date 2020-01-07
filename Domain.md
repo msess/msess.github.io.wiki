@@ -12,6 +12,18 @@ I have chosen gandi.net because:
 * easy hosting with github pages
 * free ssl certificates
 
+# Renewing Domains
+
+To renew the domain email any or all of these people:
+
+anjan@momi.ca (he can add other payers. VP Services: contact anjan to add you as a payer)
+
+liuj123123@gmail.com
+
+neerajb@sfu.ca
+
+To payers: make sure you delete your payment method after paying for the domain
+
 ## Emails
 
 We are allowed two mailboxes (emails we can send as and receive from) and unlimited forwarding emails (emails we can recieve from but not send as). The forwarding emails must be updated so that the new exec team's sfu emails are forwarded to (use: https://admin.gandi.net/?locale=en). The two mailboxes (vpcomms@msess.ca and president@msess.ca) MUST have their passwords reset (use: https://admin.gandi.net/?locale=en).
