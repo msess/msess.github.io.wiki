@@ -39,4 +39,9 @@ https://news.gandi.net/en/2017/06/gandiv5-organizations-and-teams/
 
 https://docs.gandi.net/en/managing_an_organization/teams/index.html
 
+Have the new VP comms make a new gandi.net account and github account (not needed if they already have one).
+Add them to the msess organization on github and msess organization on gandi.
+
+*Make sure the new VP comms uses their real names for their gandi account and doesn't name it msess*. The msess organization on gandi is setup such that multiple people can pay for the domain to prevent losing the domain during transitional years.
+
 If you need help. Email anjan@momi.ca (a former VP comm for MSESS)
