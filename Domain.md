@@ -32,7 +32,7 @@ To log into vpcomms@msess.ca or president@msess.ca go to: [http://webmail.msess.
 
 ## ACTION REQUIRED: New VP comms
 
-When a new VPcomms is initiated, we must pay for the domain (it costs $18 per year) and the new VPcomms MUST be given access to the gandi organization so that he may pay, update the emails, and update the website (should it change).
+When a new VPcomms is initiated, we must pay for the domain (it costs $18 per year) and the new VPcomms MUST be given access to the gandi organization so that they may pay, update the emails, and update the website (should it change).
 
 See:
 https://news.gandi.net/en/2017/06/gandiv5-organizations-and-teams/
