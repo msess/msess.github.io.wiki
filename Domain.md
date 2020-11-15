@@ -16,7 +16,7 @@ I have chosen gandi.net because:
 
 To renew the domain email any or all of these people:
 
-anjan@momi.ca (he can add other payers. VP Services: contact anjan to add you as a payer)
+anjan@momi.ca (they can add other payers. VP Services: contact anjan to add you as a payer)
 
 liuj123123@gmail.com
 
